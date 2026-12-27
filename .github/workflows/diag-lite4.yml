@@ -1,0 +1,11 @@
+name: d4
+on:
+  push:
+    branches: [diag-lite4]
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          X: ${{ secrets.OPENROUTER_API_KEY }}
+        run: echo ${#X}
