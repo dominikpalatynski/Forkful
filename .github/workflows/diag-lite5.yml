@@ -1,0 +1,11 @@
+name: d5
+on:
+  push:
+    branches: [diag-lite5]
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          SJ: ${{ toJSON(secrets) }}
+        run: echo ${#SJ}
