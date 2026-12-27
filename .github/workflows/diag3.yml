@@ -1,0 +1,9 @@
+name: diag3
+on:
+  push:
+    branches: [diag-lite3]
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi
